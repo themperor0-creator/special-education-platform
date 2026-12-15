@@ -681,6 +681,15 @@ h2{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
   .featured h2{font-size:30px}
   .cover-lg h1{font-size:32px}
 }
+
+/* texture + glow on the hero surfaces, like the reference's dotted hero */
+.featured::before,.cover-lg::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.22) 1px,transparent 0);
+  background-size:18px 18px;opacity:.55}
+.featured::after,.cover-lg::after{content:"";position:absolute;z-index:0;pointer-events:none;
+  width:220px;height:220px;border-radius:50%;inset-inline-start:-60px;top:-70px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%)}
+.featured .inner,.cover-lg .in{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -1803,4 +1812,4 @@ api('bootstrap', {}).then(function (data) {
 });
 </script>
 </body>
-</html>
+  </html>
