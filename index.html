@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://script.google.com">
 <link rel="preconnect" href="https://script.googleusercontent.com">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F7A6C'/%3E%3Cpath d='M7 12.2l9-4 9 4-9 4-9-4z' fill='%23fff'/%3E%3Cpath d='M10 14.6v4.1c0 1.6 2.7 2.9 6 2.9s6-1.3 6-2.9v-4.1' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 /* ============ 1. النظام اللوني والقياسات ============ */
 :root{
@@ -617,6 +617,70 @@ body.dark .quick a .ico.gold{color:var(--gold)}
 .featured.has-img{background-image:linear-gradient(270deg,rgba(9,58,52,.95) 0%,rgba(9,58,52,.87) 40%,rgba(10,92,81,.55) 72%,rgba(15,122,108,.32) 100%),url(hero-learning.webp);background-size:cover;background-position:center;background-repeat:no-repeat}
 .side-img{width:100%;max-width:340px;height:auto;border-radius:var(--r-l);display:block;margin:0 0 20px;box-shadow:var(--sh-2)}
 @media(min-width:900px){.featured.has-img{min-height:234px;display:flex;align-items:center}}
+</style>
+<style id="refresh">
+/* ===== design refresh: bolder type, softer surfaces, app-like rhythm ===== */
+:root{
+  --r-s:14px;--r:18px;--r-l:24px;--r-xl:32px;
+  --teal:#0E8574;--teal-2:#0A5F53;
+  --sh-1:0 1px 2px rgba(22,48,43,.04),0 10px 26px -18px rgba(22,48,43,.30);
+  --sh-2:0 22px 48px -30px rgba(22,48,43,.45);
+  --grad-teal:linear-gradient(135deg,#14A792 0%,#0E8574 46%,#0A5F53 100%);
+  --grad-clay:linear-gradient(135deg,#EC7A4F 0%,#D9603A 52%,#B84A28 100%);
+  --font:"Almarai","Tajawal","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+body{font-family:var(--font);font-size:15.5px;line-height:1.78;letter-spacing:-.004em;-webkit-font-smoothing:antialiased}
+h1{font-size:clamp(27px,7vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.03em}
+h2{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.sub{font-size:14px;line-height:1.8}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:0;
+  color:var(--teal-2);background:var(--teal-soft);border:1px solid rgba(14,133,116,.18);
+  padding:6px 12px;border-radius:999px;text-transform:none;margin-bottom:4px}
+.section-head{margin:30px 0 14px;align-items:center}
+.section-head h2{font-size:21px}
+.card{border:1px solid rgba(22,48,43,.055);border-radius:var(--r-l);padding:18px;box-shadow:var(--sh-1)}
+.btn{min-height:52px;border-radius:18px;font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+.btn.primary{background:var(--grad-teal);box-shadow:0 16px 32px -18px rgba(14,133,116,.95)}
+.brand-mark{border-radius:14px;background:var(--grad-teal);box-shadow:0 10px 22px -12px rgba(14,133,116,.95)}
+.brand-name{font-weight:800;letter-spacing:-.02em}
+.topbar{border-bottom:1px solid rgba(22,48,43,.06)}
+.topbar .tabs a{border-radius:12px;font-weight:600}
+.topbar .tabs a.on{background:var(--teal-soft);color:var(--teal-2)}
+.featured{border-radius:var(--r-xl);padding:26px 22px;margin-bottom:16px;
+  background-image:linear-gradient(270deg,rgba(9,58,52,.97) 0%,rgba(9,58,52,.9) 38%,rgba(10,92,81,.55) 72%,rgba(14,133,116,.32) 100%),url(hero-learning.webp)}
+.featured h2{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.2;margin:10px 0 8px}
+.featured .tag{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.26);font-weight:700}
+.featured .btn{background:#fff;color:var(--teal-2);border-radius:999px;min-height:48px;box-shadow:0 16px 30px -18px rgba(0,0,0,.7)}
+.cover-lg{border-radius:var(--r-xl);padding:24px 20px 22px;min-height:190px;display:flex;align-items:flex-end}
+.cover-lg h1{font-size:28px;letter-spacing:-.03em}
+.cover-lg .chip{background:rgba(255,255,255,.2);color:#fff;font-weight:700}
+.lesson{border-radius:16px;border:1px solid rgba(22,48,43,.06);padding:13px 14px;box-shadow:var(--sh-1)}
+.lesson .n{border-radius:12px;background:var(--teal-soft);color:var(--teal-2);font-weight:800}
+.lesson .play{background:var(--grad-teal);color:#fff;border-radius:999px;box-shadow:0 10px 20px -12px rgba(14,133,116,.9)}
+.lesson .play.locked{background:var(--line-2);color:var(--ink-3);box-shadow:none}
+.chips button{font-weight:700;font-size:13px;padding:9px 16px}
+.chips button.on{background:var(--ink);color:var(--page);border-color:var(--ink);box-shadow:0 10px 22px -14px rgba(22,48,43,.8)}
+.status{border-radius:16px;font-size:13.5px}
+.chip{border-radius:999px;font-weight:700}
+.price{font-weight:800;font-size:15px}
+.bar{height:8px}
+.bar i{background:var(--grad-teal)}
+.tabbar{border-top:1px solid rgba(22,48,43,.06);box-shadow:0 -10px 30px -24px rgba(22,48,43,.5)}
+.tabbar a{font-weight:600}
+.tabbar a.on{color:var(--teal-2)}
+.auth-card{border-radius:var(--r-xl);padding:28px 22px 26px}
+.auth-mark{border-radius:22px;background:var(--grad-teal)}
+.auth-side h2{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.side-feats>div,.auth-feats span{border-radius:16px}
+.field .lbl{font-weight:700}
+.inp{border-radius:16px;min-height:54px}
+.seg{border-radius:16px}
+.seg button{border-radius:12px;font-weight:700}
+@media(min-width:768px){
+  h1{font-size:34px}
+  .featured h2{font-size:30px}
+  .cover-lg h1{font-size:32px}
+}
 </style>
 </head>
 <body>
@@ -1739,4 +1803,4 @@ api('bootstrap', {}).then(function (data) {
 });
 </script>
 </body>
-  </html>
+</html>
